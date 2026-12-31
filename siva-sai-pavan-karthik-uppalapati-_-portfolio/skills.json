@@ -1,0 +1,42 @@
+{
+  "AI & Machine Learning": [
+    "Generative AI",
+    "LLMs",
+    "AI Agents",
+    "RAG",
+    "Document AI",
+    "OCR",
+    "NLP",
+    "Computer Vision",
+    "PyTorch",
+    "Hugging Face"
+  ],
+  "Full-Stack Development": [
+    "Python",
+    "TypeScript",
+    "SQL",
+    "React",
+    "Next.js",
+    "Node.js",
+    "FastAPI",
+    "REST APIs"
+  ],
+  "Cloud & Data": [
+    "Azure Databricks",
+    "Azure OpenAI",
+    "GCP Vertex AI",
+    "PostgreSQL",
+    "Supabase",
+    "Vercel",
+    "ETL"
+  ],
+  "Security & Delivery": [
+    "RBAC",
+    "Row-Level Security",
+    "Single Sign-On",
+    "GitHub Actions CI/CD",
+    "Docker",
+    "Playwright",
+    "Vitest"
+  ]
+}

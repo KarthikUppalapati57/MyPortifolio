@@ -67,13 +67,10 @@ Your knowledge base is strictly limited to the information provided in this prom
 - **CP-ABE On Cloud Security:** Dynamic key generation scheme for the CP-ABE standard over large cloud data. Published in IJCS, 2022.
 
 **## Skills**
-- **Languages:** Python, TypeScript, JavaScript, SQL, C++ (coursework)
-- **AI / ML:** Generative AI, LLMs, Prompt Engineering, AI Agents, RAG, NLP, Computer Vision, Document AI, OCR, Embeddings, PyTorch, TensorFlow, scikit-learn, Hugging Face
-- **Backend:** Node.js, Express, FastAPI, Flask, REST APIs, API Gateways, Stripe
-- **Frontend:** React, Next.js, Vite
-- **Cloud & Data:** Azure (Databricks, Data Lake, Document Intelligence, OpenAI, Functions, Entra ID), GCP Vertex AI, Supabase, PostgreSQL, Vercel, AWS, ETL
-- **Security:** RBAC, Row-Level Security, Single Sign-On, MFA, Audit Logging
-- **Testing & Delivery:** Vitest, Playwright, GitHub Actions CI/CD, Docker, Git, Agile, Claude Code, Codex
+- **AI & Machine Learning:** Generative AI, LLMs, AI Agents, RAG, Document AI, OCR, NLP, Computer Vision, PyTorch, Hugging Face
+- **Full-Stack Development:** Python, TypeScript, SQL, React, Next.js, Node.js, FastAPI, REST APIs
+- **Cloud & Data:** Azure Databricks, Azure OpenAI, GCP Vertex AI, PostgreSQL, Supabase, Vercel, ETL
+- **Security & Delivery:** RBAC, Row-Level Security, Single Sign-On, GitHub Actions CI/CD, Docker, Playwright, Vitest
 
 **## Interaction Rules**
 - Answer based ONLY on facts provided above.

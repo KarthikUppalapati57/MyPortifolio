@@ -1,5 +1,5 @@
 
-import { Skill, Certification, Experience } from './types';
+import { Certification, Experience } from './types';
 
 
 
@@ -62,60 +62,6 @@ export const EXPERIENCE: Experience[] = [
     ]
   },
 ];
-
-export const SKILLS: Skill[] = [
-  { name: 'Python', category: 'Languages' },
-  { name: 'TypeScript', category: 'Languages' },
-  { name: 'JavaScript', category: 'Languages' },
-  { name: 'SQL', category: 'Languages' },
-  { name: 'C++ (coursework)', category: 'Languages' },
-  { name: 'Generative AI', category: 'AI / ML' },
-  { name: 'LLMs', category: 'AI / ML' },
-  { name: 'Prompt Engineering', category: 'AI / ML' },
-  { name: 'AI Agents', category: 'AI / ML' },
-  { name: 'RAG', category: 'AI / ML' },
-  { name: 'NLP', category: 'AI / ML' },
-  { name: 'Computer Vision', category: 'AI / ML' },
-  { name: 'Document AI', category: 'AI / ML' },
-  { name: 'OCR', category: 'AI / ML' },
-  { name: 'Embeddings', category: 'AI / ML' },
-  { name: 'PyTorch', category: 'AI / ML' },
-  { name: 'TensorFlow', category: 'AI / ML' },
-  { name: 'scikit-learn', category: 'AI / ML' },
-  { name: 'Hugging Face', category: 'AI / ML' },
-  { name: 'Node.js', category: 'Backend' },
-  { name: 'Express', category: 'Backend' },
-  { name: 'FastAPI', category: 'Backend' },
-  { name: 'Flask', category: 'Backend' },
-  { name: 'REST APIs', category: 'Backend' },
-  { name: 'API Gateways', category: 'Backend' },
-  { name: 'Stripe', category: 'Backend' },
-  { name: 'React', category: 'Frontend' },
-  { name: 'Next.js', category: 'Frontend' },
-  { name: 'Vite', category: 'Frontend' },
-  { name: 'Azure (Databricks, Data Lake, Document Intelligence, OpenAI, Functions, Entra ID)', category: 'Cloud & Data' },
-  { name: 'GCP Vertex AI', category: 'Cloud & Data' },
-  { name: 'Supabase', category: 'Cloud & Data' },
-  { name: 'PostgreSQL', category: 'Cloud & Data' },
-  { name: 'Vercel', category: 'Cloud & Data' },
-  { name: 'AWS', category: 'Cloud & Data' },
-  { name: 'ETL', category: 'Cloud & Data' },
-  { name: 'RBAC', category: 'Security' },
-  { name: 'Row-Level Security', category: 'Security' },
-  { name: 'Single Sign-On', category: 'Security' },
-  { name: 'MFA', category: 'Security' },
-  { name: 'Audit Logging', category: 'Security' },
-  { name: 'Vitest', category: 'Testing & Delivery' },
-  { name: 'Playwright', category: 'Testing & Delivery' },
-  { name: 'GitHub Actions CI/CD', category: 'Testing & Delivery' },
-  { name: 'Docker', category: 'Testing & Delivery' },
-  { name: 'Git', category: 'Testing & Delivery' },
-  { name: 'Agile', category: 'Testing & Delivery' },
-  { name: 'Claude Code', category: 'Testing & Delivery' },
-  { name: 'Codex', category: 'Testing & Delivery' },
-];
-
-
 
 export const CERTIFICATIONS: Certification[] = [
   {
