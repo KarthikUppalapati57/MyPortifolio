@@ -11,10 +11,10 @@ const Hero: React.FC = () => {
         {/* Text Content - Left Side */}
         <div className="md:w-3/5 text-center md:text-left">
           <p className="text-lg text-red-500 mb-2 font-mono">Hi, my name is</p>
-          <h1 className="text-5xl md:text-7xl font-bold text-gray-50 mb-4">Siva Sai Pavan Karthik Uppalapati.</h1>
-          <h2 className="text-4xl md:text-6xl font-bold text-gray-400 mb-6">I build intelligent solutions.</h2>
+          <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-gray-50 mb-4">Siva Sai Pavan Karthik Uppalapati</h1>
+          <h2 className="text-2xl md:text-3xl font-semibold text-red-400 mb-6">AI Engineer · I build intelligent solutions</h2>
           <p className="max-w-xl text-lg text-gray-300 mb-8 mx-auto md:mx-0">
-            I'm an AI enthusiast and problem-solver driven by a passion for building smart, scalable, and user-centric solutions. With hands-on experience in machine learning, data-driven applications, and responsive web design, I turn complex ideas into real-world impact. I don’t just code — I create.
+            AI Engineer with an M.S. in Computer Science who ships production software end to end. I built RestOps 360, a live multi-tenant restaurant operations SaaS, where LLM-based extraction cut invoice processing from 2–3 hours to 30 seconds.
           </p>
           <button
             onClick={handleViewWorkClick}
@@ -22,6 +22,10 @@ const Hero: React.FC = () => {
           >
             View My Work
           </button>
+          <div className="inline-flex gap-6 ml-6 text-gray-300 font-semibold align-middle">
+            <a href="https://github.com/KarthikUppalapati57" target="_blank" rel="noopener noreferrer" className="hover:text-red-400">GitHub</a>
+            <a href="https://www.linkedin.com/in/karthik-uppalapati05" target="_blank" rel="noopener noreferrer" className="hover:text-red-400">LinkedIn</a>
+          </div>
         </div>
 
         {/* Image - Right Side */}

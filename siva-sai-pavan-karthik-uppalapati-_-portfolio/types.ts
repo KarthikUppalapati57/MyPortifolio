@@ -1,15 +1,24 @@
+
 export interface Project {
   title: string;
   description: string;
   tags: string[];
-  imageUrl: string;
+  imageUrl?: string;
   liveUrl?: string;
   sourceUrl?: string;
 }
 
+export interface Experience {
+  company: string;
+  role: string;
+  location: string;
+  period: string;
+  bullets: string[];
+}
+
 export interface Skill {
   name: string;
-  category: 'AI & Data Science' | 'Web & Backend' | 'Tools & Platforms';
+  category: string;
 }
 
 export interface ChatMessage {

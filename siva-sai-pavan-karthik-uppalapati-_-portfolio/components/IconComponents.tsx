@@ -74,6 +74,14 @@ export const CourseraIcon: React.FC<IconProps> = ({ className }) => (
   </svg>
 );
 
+export const CredlyIcon: React.FC<IconProps> = ({ className }) => (
+    <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor" className={className}>
+        <title>Credly</title>
+        <path d="M12 0L2.196 5.617v11.164L12 22.383l9.804-5.602V5.617L12 0zm0 1.383l8.421 4.814L12 11.011 3.579 6.197 12 1.383zm-.595 11.218l-7.733-4.418v8.837l7.733 4.419v-8.838zm1.19 0v8.838l7.733-4.419v-8.837l-7.733 4.418z"/>
+    </svg>
+);
+
+
 export const BriefcaseIcon: React.FC<IconProps> = ({ className }) => (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
         <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>

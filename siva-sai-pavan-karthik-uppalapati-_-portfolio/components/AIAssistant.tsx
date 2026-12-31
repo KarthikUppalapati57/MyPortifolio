@@ -82,7 +82,6 @@ const AIAssistant: React.FC = () => {
         <div className="fixed bottom-24 right-6 w-full max-w-sm h-[60vh] bg-gray-950/80 backdrop-blur-md rounded-lg shadow-2xl flex flex-col z-50 border border-gray-700/50 overflow-hidden">
           <header className="bg-black/30 p-4 flex justify-between items-center border-b border-gray-800/80">
             <h3 className="text-lg font-bold text-gray-100">AI Assistant</h3>
-            <p className="text-xs text-red-500">Powered by Gemini</p>
           </header>
 
           <div className="flex-1 p-4 overflow-y-auto">

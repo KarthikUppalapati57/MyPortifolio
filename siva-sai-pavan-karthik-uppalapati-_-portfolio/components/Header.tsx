@@ -14,7 +14,6 @@ const Header: React.FC = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // Lock body scroll when mobile menu is open
   useEffect(() => {
     if (isMenuOpen) {
       document.body.style.overflow = 'hidden';
@@ -28,8 +27,10 @@ const Header: React.FC = () => {
 
   const navLinks = [
     { href: '#about', label: 'About' },
+    { href: '#experience', label: 'Experience' },
     { href: '#projects', label: 'Work' },
     { href: '#skills', label: 'Skills' },
+    { href: '#credentials', label: 'Credentials' },
     { href: '#contact', label: 'Contact' },
   ];
 
@@ -40,22 +41,15 @@ const Header: React.FC = () => {
 
       const targetElement = document.querySelector(href);
       if (targetElement) {
-        // Close menu if it's open
         if (isMenuOpen) {
           setIsMenuOpen(false);
-          // Wait for the menu closing animation (300ms) to complete before scrolling
-          // to ensure body scroll is restored and avoid jank.
           setTimeout(() => {
             targetElement.scrollIntoView({ behavior: 'smooth' });
           }, 300);
         } else {
-          // If menu is not open (desktop view), scroll immediately.
           targetElement.scrollIntoView({ behavior: 'smooth' });
         }
       }
-    } else if (isMenuOpen) {
-      // Handle non-anchor links (if any) in mobile menu
-      setIsMenuOpen(false);
     }
   };
 
@@ -68,7 +62,6 @@ const Header: React.FC = () => {
               <span className="text-red-500">K</span>arthik <span className="text-red-500">U</span>ppalapati
             </a>
             
-            {/* Desktop Navigation */}
             <nav className="hidden md:flex">
               <ul className="flex items-center space-x-8">
                 {navLinks.map((link) => (
@@ -81,7 +74,6 @@ const Header: React.FC = () => {
               </ul>
             </nav>
 
-            {/* Mobile Menu Button */}
             <button
               className="md:hidden text-gray-300 hover:text-red-500 z-[60]"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
@@ -93,7 +85,6 @@ const Header: React.FC = () => {
         </div>
       </header>
 
-      {/* Mobile Menu Overlay */}
       <div
         className={`fixed inset-0 bg-gray-950/90 backdrop-blur-lg z-40 flex items-center justify-center transition-opacity duration-300 ease-in-out md:hidden ${
           isMenuOpen ? 'opacity-100 visible' : 'opacity-0 invisible'

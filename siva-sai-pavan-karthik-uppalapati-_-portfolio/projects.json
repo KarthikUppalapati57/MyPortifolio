@@ -1,0 +1,127 @@
+{
+  "projects": [
+    {
+      "title": "RestOps 360",
+      "imageUrl": "/logos/restops360.svg",
+      "description": "Live multi-tenant restaurant operations SaaS with 31 modules used by 10 locations. LLM-based extraction cut invoice processing from 2–3 hours to 30 seconds.",
+      "liveUrl": "https://restops-360.com",
+      "tags": [
+        "React",
+        "Node.js",
+        "PostgreSQL",
+        "Vertex AI"
+      ]
+    },
+    {
+      "title": "CrewOS",
+      "imageUrl": "/logos/crewos.svg",
+      "description": "Workforce management (scheduling, attendance) that will merge into RestOps 360, with Stripe subscription billing and automatic failed-payment recovery. In progress.",
+      "tags": [
+        "Next.js",
+        "Node.js",
+        "Supabase",
+        "Stripe"
+      ]
+    },
+    {
+      "title": "ProformaOS Finance Module",
+      "imageUrl": "/logos/proformaos.svg",
+      "description": "Completed the 22-feature Finance module (general ledger, AP/AR, bank reconciliation, budgets, period close) in 12 days, with 200+ REST endpoints.",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Express",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "title": "Multimodal Bio-Acoustics & Behavioral Decoding Engine",
+      "description": "Co-developed a multitask HuBERT model in PyTorch that classifies dolphin behavior at 79.23% and vocalization type at 73.75% accuracy, with Gemini plain-language explanations.",
+      "imageUrl": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?q=80&w=800&auto=format&fit=crop",
+      "sourceUrl": "https://github.com/KarthikUppalapati57/Non-Human-Language-2",
+      "tags": [
+        "Python",
+        "PyTorch",
+        "Gemini API",
+        "Transformer",
+        "Bio-Acoustics"
+      ]
+    },
+    {
+      "title": "Automated PII Redaction & Document Intelligence",
+      "description": "Fine-tuned BERT and YOLO to protect personal information and signatures in PDFs, reducing over-redaction by 98% with overlap filtering.",
+      "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=800&auto=format&fit=crop",
+      "sourceUrl": "https://github.com/KarthikUppalapati57/Redaction-Of-Personally-Identifiable-Information",
+      "tags": [
+        "Python",
+        "BERT",
+        "YOLO",
+        "Computer Vision"
+      ]
+    },
+    {
+      "title": "Customer Churn Prediction Chatbot",
+      "description": "Predicts banking and streaming churn at 97% accuracy with Random Forest models that explain contributing factors, served through a React and Flask chatbot and dashboard.",
+      "imageUrl": "https://raw.githubusercontent.com/KarthikUppalapati57/MyPortifolio/331a2a5915cc3979523c22398d9a3b98a23fc211/Google_AI_Studio_2025-07-16T00_40_06.599Z.png",
+      "sourceUrl": "https://github.com/karthikuppalapati57/customer-churn",
+      "tags": [
+        "Python",
+        "Flask",
+        "React",
+        "Random Forest",
+        "MLOps"
+      ]
+    },
+    {
+      "title": "Google GenAI Exchange Hackathon Prototype",
+      "description": "Gemini-powered AI Career Advisor that matches users to career paths and jobs from their skills, built with React and Firebase.",
+      "imageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=800&auto=format&fit=crop",
+      "liveUrl": "https://personal-advisor-23aa7.web.app",
+      "tags": [
+        "React",
+        "Firebase",
+        "Gemini API",
+        "Node.js",
+        "Web Scraping"
+      ]
+    },
+    {
+      "title": "Hospital Readmission Prediction",
+      "description": "Developed machine learning techniques to analyze inpatient data, enabling early identification of diabetic patients at higher risk of readmission.",
+      "imageUrl": "https://raw.githubusercontent.com/KarthikUppalapati57/MyPortifolio/b5e24e911c32a037285892ee5ae1c6900c5d2884/Hospital%20Readmission.484Z.png",
+      "sourceUrl": "https://github.com/karthikuppalapati57/Hospital-Readmission-using-ML",
+      "tags": [
+        "Machine Learning",
+        "Python",
+        "Scikit-learn",
+        "Healthcare"
+      ]
+    },
+    {
+      "title": "CP-ABE On Cloud Security",
+      "description": "Dynamic key generation scheme for the CP-ABE standard over large cloud data. Published in IJCS, 2022.",
+      "imageUrl": "https://raw.githubusercontent.com/KarthikUppalapati57/MyPortifolio/b5e24e911c32a037285892ee5ae1c6900c5d2884/Cp-abe.549Z.png",
+      "sourceUrl": "https://github.com/karthikuppalapati57/CP-ABE",
+      "tags": [
+        "Cloud Computing",
+        "Cryptography",
+        "AWS",
+        "Security"
+      ]
+    }
+  ],
+  "mini": [
+    {
+      "title": "Multimodal IMDB Analysis with Keras",
+      "description": "An advanced analysis of the IMDB dataset combining both text reviews and associated metadata using Keras.",
+      "imageUrl": "https://raw.githubusercontent.com/KarthikUppalapati57/MyPortifolio/a86fdf2822c3e6ba14773bea9aeebf78d3ab0390/Multimodal%20IMDB%20Analysis%20with%20Keras.091Z.png",
+      "sourceUrl": "https://github.com/karthikuppalapati57",
+      "tags": [
+        "Keras",
+        "TensorFlow",
+        "Python",
+        "NLP"
+      ]
+    }
+  ]
+}
